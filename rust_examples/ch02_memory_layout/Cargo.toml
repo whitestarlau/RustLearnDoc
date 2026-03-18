@@ -1,0 +1,8 @@
+[package]
+name = "ch02_memory_layout"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "ch02_memory_layout"
+path = "src/main.rs"

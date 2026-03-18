@@ -1,0 +1,8 @@
+[package]
+name = "ch02_borrowing"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "ch02_borrowing"
+path = "src/main.rs"

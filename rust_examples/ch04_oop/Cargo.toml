@@ -1,0 +1,8 @@
+[package]
+name = "ch04_oop"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "ch04_oop"
+path = "src/main.rs"

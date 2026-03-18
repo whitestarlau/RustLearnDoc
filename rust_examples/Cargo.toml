@@ -1,0 +1,12 @@
+[workspace]
+members = [
+    "ch01_zero_cost",
+    "ch02_memory_layout",
+    "ch02_ownership",
+    "ch02_borrowing",
+    "ch02_smart_pointers",
+    "ch02_memory_safety",
+    "ch03_error_handling",
+    "ch04_oop",
+]
+resolver = "2"

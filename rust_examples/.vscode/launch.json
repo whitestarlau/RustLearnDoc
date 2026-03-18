@@ -1,0 +1,125 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "lldb",
+            "request": "launch",
+            "name": "ch01: 零成本抽象",
+            "cargo": {
+                "args": [
+                    "build",
+                    "--bin",
+                    "ch01_zero_cost",
+                    "--package",
+                    "ch01_zero_cost"
+                ]
+            },
+            "preLaunchTask": "rust: build ch01_zero_cost"
+        },
+        {
+            "type": "lldb",
+            "request": "launch",
+            "name": "ch02: 内存布局",
+            "cargo": {
+                "args": [
+                    "build",
+                    "--bin",
+                    "ch02_memory_layout",
+                    "--package",
+                    "ch02_memory_layout"
+                ]
+            },
+            "preLaunchTask": "rust: build ch02_memory_layout"
+        },
+        {
+            "type": "lldb",
+            "request": "launch",
+            "name": "ch02: 所有权系统",
+            "cargo": {
+                "args": [
+                    "build",
+                    "--bin",
+                    "ch02_ownership",
+                    "--package",
+                    "ch02_ownership"
+                ]
+            },
+            "preLaunchTask": "rust: build ch02_ownership"
+        },
+        {
+            "type": "lldb",
+            "request": "launch",
+            "name": "ch02: 借用与生命周期",
+            "cargo": {
+                "args": [
+                    "build",
+                    "--bin",
+                    "ch02_borrowing",
+                    "--package",
+                    "ch02_borrowing"
+                ]
+            },
+            "preLaunchTask": "rust: build ch02_borrowing"
+        },
+        {
+            "type": "lldb",
+            "request": "launch",
+            "name": "ch02: 智能指针",
+            "cargo": {
+                "args": [
+                    "build",
+                    "--bin",
+                    "ch02_smart_pointers",
+                    "--package",
+                    "ch02_smart_pointers"
+                ]
+            },
+            "preLaunchTask": "rust: build ch02_smart_pointers"
+        },
+        {
+            "type": "lldb",
+            "request": "launch",
+            "name": "ch02: 内存安全保证",
+            "cargo": {
+                "args": [
+                    "build",
+                    "--bin",
+                    "ch02_memory_safety",
+                    "--package",
+                    "ch02_memory_safety"
+                ]
+            },
+            "preLaunchTask": "rust: build ch02_memory_safety"
+        },
+        {
+            "type": "lldb",
+            "request": "launch",
+            "name": "ch03: 错误处理",
+            "cargo": {
+                "args": [
+                    "build",
+                    "--bin",
+                    "ch03_error_handling",
+                    "--package",
+                    "ch03_error_handling"
+                ]
+            },
+            "preLaunchTask": "rust: build ch03_error_handling"
+        },
+        {
+            "type": "lldb",
+            "request": "launch",
+            "name": "ch04: 面向对象设计",
+            "cargo": {
+                "args": [
+                    "build",
+                    "--bin",
+                    "ch04_oop",
+                    "--package",
+                    "ch04_oop"
+                ]
+            },
+            "preLaunchTask": "rust: build ch04_oop"
+        }
+    ]
+}

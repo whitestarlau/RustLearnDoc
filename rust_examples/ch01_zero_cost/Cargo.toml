@@ -1,0 +1,8 @@
+[package]
+name = "ch01_zero_cost"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "ch01_zero_cost"
+path = "src/main.rs"

@@ -1,0 +1,95 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "rust: build ch01_zero_cost",
+            "type": "shell",
+            "command": "cargo build --bin ch01_zero_cost",
+            "args": [],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": ["$rustc"]
+        },
+        {
+            "label": "rust: build ch02_memory_layout",
+            "type": "shell",
+            "command": "cargo build --bin ch02_memory_layout",
+            "args": [],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": ["$rustc"]
+        },
+        {
+            "label": "rust: build ch02_ownership",
+            "type": "shell",
+            "command": "cargo build --bin ch02_ownership",
+            "args": [],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": ["$rustc"]
+        },
+        {
+            "label": "rust: build ch02_borrowing",
+            "type": "shell",
+            "command": "cargo build --bin ch02_borrowing",
+            "args": [],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": ["$rustc"]
+        },
+        {
+            "label": "rust: build ch02_smart_pointers",
+            "type": "shell",
+            "command": "cargo build --bin ch02_smart_pointers",
+            "args": [],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": ["$rustc"]
+        },
+        {
+            "label": "rust: build ch02_memory_safety",
+            "type": "shell",
+            "command": "cargo build --bin ch02_memory_safety",
+            "args": [],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": ["$rustc"]
+        },
+        {
+            "label": "rust: build ch03_error_handling",
+            "type": "shell",
+            "command": "cargo build --bin ch03_error_handling",
+            "args": [],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": ["$rustc"]
+        },
+        {
+            "label": "rust: build ch04_oop",
+            "type": "shell",
+            "command": "cargo build --bin ch04_oop",
+            "args": [],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": ["$rustc"]
+        },
+        {
+            "label": "rust: build all",
+            "type": "shell",
+            "command": "cargo build",
+            "args": [],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": ["$rustc"]
+        }
+    ]
+}
