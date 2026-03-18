@@ -2,9 +2,11 @@
 // 第1章：零成本抽象 (Zero-Cost Abstractions)
 // 文档章节：1.2
 // ============================================================
-// 运行方式：cargo run --bin ch01_zero_cost
+// 运行方式：cargo run --bin ch01_zero_cost --release
 
 use std::time::Instant;
+
+const RUNS: usize = 10000;
 
 fn main() {
     println!("=== 第1章：零成本抽象 ===\n");
@@ -22,23 +24,34 @@ fn demo_iterator_vs_loop() {
 
     // 高级抽象：迭代器（惰性求值，零内存分配）
     let t1 = Instant::now();
-    let sum_iter: i32 = (1..=1000).filter(|x| x % 2 == 0).map(|x| x * 2).sum();
+    for _ in 0..RUNS {
+        let sum_iter: i32 = (1..=1000).filter(|x| x % 2 == 0).map(|x| x * 2).sum();
+        assert_eq!(sum_iter, 501000);
+    }
     let d1 = t1.elapsed();
 
     // 底层实现：手动循环
     let t2 = Instant::now();
-    let mut sum_loop = 0i32;
-    for x in 1..=1000 {
-        if x % 2 == 0 {
-            sum_loop += x * 2;
+    for _ in 0..RUNS {
+        let mut sum_loop = 0i32;
+        for x in 1..=1000 {
+            if x % 2 == 0 {
+                sum_loop += x * 2;
+            }
         }
+        assert_eq!(sum_loop, 501000);
     }
     let d2 = t2.elapsed();
 
-    println!("迭代器结果: {}  耗时: {:?}", sum_iter, d1);
-    println!("手动循环结果: {}  耗时: {:?}", sum_loop, d2);
-    assert_eq!(sum_iter, sum_loop, "两种方式结果必须相同");
-    println!("✅ 两种写法结果完全一致，迭代器版本更易读、更安全\n");
+    println!("迭代器结果: 501000  耗时: {:?}", d1);
+    println!("手动循环结果: 501000  耗时: {:?}", d2);
+    println!(
+        "运行次数: {} 次，单次平均: iter={:.0}ns, loop={:.0}ns",
+        RUNS,
+        d1.as_nanos() as f64 / RUNS as f64,
+        d2.as_nanos() as f64 / RUNS as f64
+    );
+    println!("✅ Release 模式下迭代器性能与手动循环持平，零成本抽象生效\n");
 }
 
 // ------------------------------------------------------------

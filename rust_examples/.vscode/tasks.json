@@ -2,6 +2,16 @@
     "version": "2.0.0",
     "tasks": [
         {
+            "label": "rust: build ch01_zero_cost --release",
+            "type": "shell",
+            "command": "cargo build --bin ch01_zero_cost --release",
+            "args": [],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": ["$rustc"]
+        },
+        {
             "label": "rust: build ch01_zero_cost",
             "type": "shell",
             "command": "cargo build --bin ch01_zero_cost",

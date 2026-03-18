@@ -4,7 +4,23 @@
         {
             "type": "lldb",
             "request": "launch",
-            "name": "ch01: 零成本抽象",
+            "name": "ch01: 零成本抽象 (release)",
+            "cargo": {
+                "args": [
+                    "build",
+                    "--bin",
+                    "ch01_zero_cost",
+                    "--package",
+                    "ch01_zero_cost",
+                    "--release"
+                ]
+            },
+            "preLaunchTask": "rust: build ch01_zero_cost --release"
+        },
+        {
+            "type": "lldb",
+            "request": "launch",
+            "name": "ch01: 零成本抽象 (debug)",
             "cargo": {
                 "args": [
                     "build",
